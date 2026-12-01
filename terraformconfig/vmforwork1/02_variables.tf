@@ -121,8 +121,9 @@ variable "VnetConfig" {
     VnetPrivate             = optional(bool, false)
     VnetObjectIndex         = optional(number, 1)
     VnetEnableBastion       = optional(bool, false)
+    VnetEnableNatGateway    = optional(bool, false)
     VnetLinkToAksEasUsDns   = optional(bool, false)
-    VnetLinkToAksFrCeDns    = optional(bool, false)
+    VnetLinkToAksFrCeDns    = optional(bool, true)
     SubnetsConfig = list(object({
       Name             = optional(string, null)
       AllowCustomName  = optional(bool, false)

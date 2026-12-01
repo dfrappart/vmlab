@@ -10,7 +10,7 @@ module "vnet" {
   StaLogId             = azurerm_storage_account.StaMonitor.id
   ObjectIndex          = each.value.VnetObjectIndex
   Location             = each.value.VnetLocation
-  EnableNatGateway     = true
+  EnableNatGateway     = each.value.VnetEnableNatGateway
   NatGatewayPubIpCount = 1
 
 

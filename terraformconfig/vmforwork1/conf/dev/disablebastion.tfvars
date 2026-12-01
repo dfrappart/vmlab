@@ -6,6 +6,7 @@ VnetConfig = {
     VNetAddressSpace  = "172.22.0.0/24"
     VnetEnableBastion = false
     VnetPeered        = false
+    VnetEnableNatGateway = false
     SubnetsConfig = [
       {
         Name          = "Subnet1"
